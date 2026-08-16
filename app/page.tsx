@@ -24,7 +24,7 @@ export default function Home() {
           <div className="heroActions"><a className="button primary" href="#experience">Explore my journey <span>↘</span></a><a className="textLink" href="mailto:lihuizhong11543@gmail.com">Get in touch <span>→</span></a></div>
         </div>
         <div className="portraitWrap" aria-label="Portrait of Johanna Li">
-          <div className="portraitCard"><Image src="/johanna-li.png" alt="Johanna Huizhong Li" fill priority sizes="(max-width: 760px) 82vw, 34vw" /></div>
+          <div className="portraitCard"><Image src="/johanna-li-portrait.jpg" alt="Johanna Huizhong Li outdoors" fill priority sizes="(max-width: 760px) 82vw, 34vw" /></div>
           <div className="orbit orbitOne" /><div className="orbit orbitTwo" />
           <div className="note"><b>Now</b><span>Master of Secondary Teaching</span></div>
         </div>
